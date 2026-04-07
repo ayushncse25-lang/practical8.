@@ -1,0 +1,51 @@
+<html>
+<head>
+    <title>Image Hover Effect</title>
+
+   
+    <link rel="stylesheet" href="pr8.css">
+</head>
+
+<body>
+<h1> Ayush Nair</h1>
+<h2> CS25079</h2>
+
+<h2>Image Gallery</h2>
+
+<div class="AB">
+    <img src="ayush1.jpeg" alt="Image 1">
+    <img src="ayush2.jpeg" alt="Image 2">
+    <img src="ayush3.jpg" alt="Image 3">
+    <img src="ayush4.jpeg" alt="Image 4">
+    <img src="ayush5.jpeg" alt="Image 5">
+
+
+</div>
+
+</body>
+</html>
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right,black,white)
+}
+
+
+.AB {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.AB img {
+    height: 200px;
+    width: 200px;
+    transition: 0.5s;
+}
+
+
+.AB img:hover {
+    transform: scale(1.1);
+}
